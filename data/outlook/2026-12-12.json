@@ -1,10 +1,10 @@
 {
   "issued": "2026-12-12",
   "edition": "morning",
-  "issued_at": "2026-12-12T01:26Z",
-  "forecast_run": "2026-12-11 12:00 UTC",
+  "issued_at": "2026-12-12T10:45Z",
+  "forecast_run": "2026-12-12 00:00 UTC",
   "observed_rain_last_3_days_mm": 0.0,
-  "observed_period": "the last 2\u00bd days",
+  "observed_period": "the last 3 days",
   "observed_days": [
     {
       "date": "2026-12-09",
@@ -20,27 +20,12 @@
     },
     {
       "date": "2026-12-11",
-      "until": "12:00 UTC",
-      "product": "GPM_3IMERGHHE.07",
+      "product": "GPM_3IMERGDE.07",
       "mean_mm": 0.0,
       "max_mm": 0.0
     }
   ],
   "days": [
-    {
-      "day": "2026-12-11",
-      "p_wet": 0.0,
-      "p_very_wet": 0.0,
-      "median_mm": 0.0,
-      "prior_3d_mm": 0.0,
-      "level": "LOW",
-      "start": "2026-12-11T12:00:00",
-      "end": "2026-12-12T12:00:00",
-      "label": "Tonight to noon Sat 12 Dec",
-      "high_tides": [
-        "Fri 20:40 (1.1 m)"
-      ]
-    },
     {
       "day": "2026-12-12",
       "p_wet": 0.0,
@@ -48,9 +33,9 @@
       "median_mm": 0.0,
       "prior_3d_mm": 0.0,
       "level": "LOW",
-      "start": "2026-12-12T12:00:00",
-      "end": "2026-12-13T12:00:00",
-      "label": "Noon Sat 12 to noon Sun 13 Dec",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-13T00:00:00",
+      "label": "Sat 12 Dec",
       "high_tides": []
     },
     {
@@ -60,9 +45,21 @@
       "median_mm": 0.0,
       "prior_3d_mm": 0.0,
       "level": "LOW",
-      "start": "2026-12-13T12:00:00",
-      "end": "2026-12-14T12:00:00",
-      "label": "Noon Sun 13 to noon Mon 14 Dec",
+      "start": "2026-12-13T00:00:00",
+      "end": "2026-12-14T00:00:00",
+      "label": "Sun 13 Dec",
+      "high_tides": []
+    },
+    {
+      "day": "2026-12-14",
+      "p_wet": 0.0,
+      "p_very_wet": 0.0,
+      "median_mm": 0.0,
+      "prior_3d_mm": 0.0,
+      "level": "LOW",
+      "start": "2026-12-14T00:00:00",
+      "end": "2026-12-15T00:00:00",
+      "label": "Mon 14 Dec",
       "high_tides": []
     }
   ],
@@ -105,5 +102,5 @@
     "likely": 0.3,
     "provisional": true
   },
-  "sms": "Lion Eyes flood outlook, 12 Dec am: Today LOW, Tomorrow LOW, Sun LOW. No action needed. moseskolleh.github.io/Lion_Eyes"
+  "sms": "Lion Eyes flood outlook, 12 Dec am: Today LOW, Tomorrow LOW, Mon LOW. No action needed. moseskolleh.github.io/Lion_Eyes"
 }
